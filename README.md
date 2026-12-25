@@ -1,198 +1,190 @@
-from pathlib import Path
-from zipfile import ZipFile, ZIP_DEFLATED
+# Build My Permanent Premium GitHub Profile README
 
-base = Path("/mnt/data/kishorsv-emerald-profile")
-assets = base / "assets"
-assets.mkdir(parents=True, exist_ok=True)
+Create a world-class, professional GitHub Profile README for **Kishor S V**, GitHub username **kishorsv**.
 
-banner = r'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Kishor S V — AI and Full-Stack Developer</title>
-  <desc id="desc">Emerald green and gold technology banner on a deep forest background.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#061A16"/>
-      <stop offset=".55" stop-color="#0B2921"/>
-      <stop offset="1" stop-color="#142B20"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#34D399"/>
-      <stop offset=".55" stop-color="#A3E635"/>
-      <stop offset="1" stop-color="#F5D76E"/>
-    </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#B7E4C7" stroke-opacity=".09" stroke-width="1"/>
-    </pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
-  <circle cx="1030" cy="75" r="170" fill="#10B981" opacity=".12"/>
-  <circle cx="1090" cy="300" r="185" fill="#D9F99D" opacity=".07"/>
-  <path d="M0 302 C250 238 380 374 660 286 S980 208 1200 258" fill="none" stroke="url(#accent)" stroke-opacity=".48" stroke-width="2"/>
-  <path d="M0 324 C250 260 380 396 660 308 S980 230 1200 280" fill="none" stroke="url(#accent)" stroke-opacity=".20" stroke-width="1"/>
-  <rect x="72" y="70" width="7" height="220" rx="4" fill="url(#accent)" filter="url(#glow)"/>
-  <text x="112" y="150" fill="#F0FDF4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="750" letter-spacing="2">KISHOR S V</text>
-  <text x="116" y="202" fill="#A7F3D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="600" letter-spacing="3">AI  •  GENERATIVE AI  •  FULL-STACK</text>
-  <text x="116" y="250" fill="#D1D5DB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20">Learning continuously. Building practical technology.</text>
-  <g transform="translate(1000 140)" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".9">
-    <circle r="62"/><circle r="39"/><circle r="13"/>
-    <path d="M0-85V-62M0 62V85M-85 0H-62M62 0H85M-60-60L-44-44M44 44L60 60M60-60L44-44M-44 44L-60 60"/>
-    <path d="M-25-25L25 25M25-25L-25 25" opacity=".55"/>
-  </g>
-</svg>
-'''
+GitHub: https://github.com/kishorsv
 
-readme = '''<div align="center">
+Portfolio: https://my-portfolio-flax-five-28.vercel.app
 
-<img src="./assets/profile-banner.svg" alt="Kishor S V — AI and Full-Stack Developer" width="100%" />
+LinkedIn: https://www.linkedin.com/in/kishor-sv/
 
-### Building useful software with AI, code, and curiosity.
+Medium: https://medium.com/@kishukishorsv123
 
-[![GitHub](https://img.shields.io/badge/GitHub-kishorsv-10251E?logo=github&logoColor=white)](https://github.com/kishorsv)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kishor-sv/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0F766E?logo=googlechrome&logoColor=white)](https://my-portfolio-flax-five-28.vercel.app)
-[![Medium](https://img.shields.io/badge/Medium-Read-111111?logo=medium&logoColor=white)](https://medium.com/@kishukishorsv123)
+## 1. Personal Identity
 
-</div>
+I am a second-year B.E. Artificial Intelligence and Machine Learning student at Mysore Royal Institute of Technology (MRIT), learning through NxtWave CCBP 4.0 Academy.
 
----
+My interests include:
+- Artificial Intelligence and Machine Learning
+- Generative AI and AI Agents
+- Python Programming and Problem Solving
+- Full-Stack Web Development
+- Software Engineering
+- Building practical technology solutions
 
-## About
+My career direction is AI Engineering and Full-Stack Software Development.
 
-I'm **Kishor S V**, a second-year **B.E. Artificial Intelligence and Machine Learning** student at **Mysore Royal Institute of Technology (MRIT)**.
+## 2. Visual Design
 
-I'm growing as an AI and full-stack developer by learning fundamentals, experimenting with modern tools, and building practical project prototypes.
+Create an original premium design called **Emerald Intelligence**.
 
-- Exploring **Artificial Intelligence, Generative AI, and AI-powered applications**
-- Building responsive web experiences and full-stack prototypes
-- Practising Python, programming, and problem-solving
-- Interested in technology that addresses meaningful real-world needs
-- Learning through projects, collaboration, and technical challenges
+Design language:
+- Deep forest green
+- Emerald green
+- Black and charcoal
+- Elegant gold highlights
+- Modern typography
+- Professional technology illustrations
+- Subtle motion and futuristic circuit patterns
+- Consistent spacing and clean layouts
 
-> **My approach:** Learn with purpose. Build with care. Improve continuously.
+The profile should look like a premium developer portfolio, not a generic README template.
 
-## Current focus
+## 3. Hero Section
 
-| Area | Technologies and learning focus |
-| --- | --- |
-| Programming | Python, Java, JavaScript, TypeScript |
-| Frontend | HTML, CSS, React |
-| Backend | Node.js, Express.js, FastAPI — learning and building |
-| Databases | PostgreSQL, MongoDB, Firebase |
-| AI | Gemini API, AI agents, Generative AI concepts |
-| Tools | Git, GitHub, VS Code |
+Include:
+- Custom repository-hosted banner.
+- My name: Kishor S V.
+- Professional title: AI Engineer | Generative AI Developer | Full-Stack Developer.
+- A short introduction.
+- Professional navigation links.
 
-## Selected projects
+## 4. About Me
 
-| Project | Overview | Links |
-| --- | --- | --- |
-| **MAUSAM** | AI-driven, hyper-local severe-weather early-warning project concept. | [Repository](https://github.com/kishorsv/MAUSAM) · [Demo](https://mausam-7kfw.vercel.app) |
-| **GLOBAL_HEALTH** | Digital health platform project. | [Repository](https://github.com/kishorsv/GLOBAL_HEALTH) · [Demo](https://global-health-1.vercel.app) |
-| **Health Companion AI** | AI-supported health companion project. | [Repository](https://github.com/kishorsv/Health-Companion-ai) |
-| **Orbital Habitat Designer** | Interactive concept for designing orbital habitats. | [Repository](https://github.com/kishorsv/Orbital-Habitat-Designer) |
-| **CivicFind India** | Government-office discovery project. | [Repository](https://github.com/kishorsv/GOVERNMENT-OFFICE-FINDER-) |
+Present my educational background, technical interests, project-building journey, and continuous learning.
 
-## Technology interests
+Clearly distinguish technologies I have learned, technologies I am currently learning, and technologies I am exploring.
 
-<div align="center">
+Never claim professional experience, advanced expertise, awards, or achievements without verified evidence.
 
-![Python](https://img.shields.io/badge/Python-143D2B?style=for-the-badge&logo=python&logoColor=FACC15)
-![Java](https://img.shields.io/badge/Java-143D2B?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![JavaScript](https://img.shields.io/badge/JavaScript-143D2B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-143D2B?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-143D2B?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-143D2B?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![FastAPI](https://img.shields.io/badge/FastAPI-143D2B?style=for-the-badge&logo=fastapi&logoColor=009688)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-143D2B?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-143D2B?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Firebase](https://img.shields.io/badge/Firebase-143D2B?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![Git](https://img.shields.io/badge/Git-143D2B?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-143D2B?style=for-the-badge&logo=github&logoColor=FFFFFF)
+## 5. Technical Skills
 
-</div>
+Organize my actual technologies into categories:
 
-## GitHub analytics
+Programming:
+- Python
+- Java
+- JavaScript
+- TypeScript
 
-These cards are optional visual extras. They are hosted by external services, so they may occasionally load slowly or become unavailable. The profile content above does not depend on them.
+Frontend:
+- HTML
+- CSS
+- Bootstrap
+- React
 
-<div align="center">
+Backend:
+- Node.js
+- Express.js
+- FastAPI
+- Java Spring Boot
 
-<a href="https://github.com/kishorsv">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kishorsv&show_icons=true&hide_border=true&bg_color=071A14&title_color=6EE7B7&icon_color=A3E635&text_color=E5F5EC&rank_icon=github" alt="Kishor's GitHub statistics" />
-</a>
-<a href="https://github.com/kishorsv">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishorsv&layout=compact&hide_border=true&bg_color=071A14&title_color=6EE7B7&text_color=E5F5EC" alt="Most used programming languages" />
-</a>
+Databases:
+- PostgreSQL
+- MongoDB
+- Firebase
 
-<a href="https://github.com/kishorsv">
-  <img width="92%" src="https://github-readme-streak-stats.herokuapp.com/?user=kishorsv&hide_border=true&background=071A14&ring=34D399&fire=F5D76E&currStreakLabel=6EE7B7&sideLabels=E5F5EC&dates=9CA3AF" alt="GitHub contribution streak" />
-</a>
+AI and Generative AI:
+- Gemini API
+- Generative AI
+- AI Agents
+- Artificial Intelligence and Machine Learning fundamentals
 
-</div>
+Developer Tools:
+- Git
+- GitHub
+- VS Code
 
-## Connect
+Do not label every technology as advanced or expert. Use appropriate learning and experience labels.
 
-- **GitHub:** [@kishorsv](https://github.com/kishorsv)
-- **LinkedIn:** [Kishor S V](https://www.linkedin.com/in/kishor-sv/)
-- **Portfolio:** [my-portfolio-flax-five-28.vercel.app](https://my-portfolio-flax-five-28.vercel.app)
-- **Medium:** [@kishukishorsv123](https://medium.com/@kishukishorsv123)
+## 6. Featured Projects
 
----
+Showcase real projects with their actual repository and available live-demo links.
 
-<div align="center">
+MAUSAM — AI-Driven Hyper-Local Weather Warning System
+Repository: https://github.com/kishorsv/MAUSAM
+Demo: https://mausam-7kfw.vercel.app
 
-### Learn • Build • Share • Repeat
+GLOBAL_HEALTH — Global Health Project
+Repository: https://github.com/kishorsv/GLOBAL_HEALTH
+Demo: https://global-health-1.vercel.app
 
-*Thanks for visiting my profile.*
+Health Companion AI
+Repository: https://github.com/kishorsv/Health-Companion-ai
 
-</div>
-'''
+Orbital Habitat Designer
+Repository: https://github.com/kishorsv/Orbital-Habitat-Designer
 
-setup = '''# Install your Emerald GitHub Profile README
+CivicFind India
+Repository: https://github.com/kishorsv/GOVERNMENT-OFFICE-FINDER-
 
-## Files
+Also include RAKTHYN, AQENIX AI, MediSense AI, and PLAYORA when their repository and project information can be verified.
 
-- `README.md` — your GitHub profile content.
-- `assets/profile-banner.svg` — the locally stored emerald banner.
+For every project, provide:
+- Project title
+- Short description
+- Technologies actually used
+- Repository link
+- Live demo link, if available
+- Project screenshot, if available
 
-## Exact setup
+Do not invent project features or claim that unfinished functionality is complete.
 
-1. Open https://github.com/kishorsv/kishorsv
-2. Open the repository's `README.md`.
-3. Choose **Edit** (pencil icon).
-4. Replace the existing content with the supplied `README.md`.
-5. Commit the change.
-6. In the same repository, create a folder named `assets` if it does not exist.
-7. Inside `assets`, create a file named `profile-banner.svg`.
-8. Paste the supplied SVG banner content into that file and commit.
-9. Refresh https://github.com/kishorsv to view the profile.
+## 7. Learning and Certifications
 
-## Important checks
+Include a professional learning section covering my journey in Python, Full-Stack Development, Generative AI, GitHub, and software development.
 
-- The repository name must exactly match your GitHub username: `kishorsv`.
-- Keep the banner path exactly as `assets/profile-banner.svg`.
-- If you rename the asset or move it, update the image path near the top of `README.md`.
-- GitHub renders Markdown and SVG images, but does not support arbitrary HTML/CSS/JavaScript. This design intentionally uses simple Markdown, badges, and a self-hosted SVG.
-- The stats cards are optional third-party images. If a stats service is unavailable, the rest of your profile remains readable. To remove them, delete the entire section titled `GitHub analytics`.
-- No external analytics service is required for the banner or main profile content.
+Show only certifications that can be verified. Keep course completion and ongoing learning clearly separated.
 
-## Maintenance
+## 8. GitHub Activity
 
-The README and banner are files in your own repository. They will remain there until you edit or delete them. No external uptime guarantee is possible for GitHub or the optional stats providers, but the core profile has few moving parts.
-'''
+Show:
+- GitHub contribution activity
+- Repository links
+- Actual repository programming languages
+- Pinned projects
+- Contribution graph
 
-(assets / "profile-banner.svg").write_text(banner, encoding="utf-8")
-(base / "README.md").write_text(readme, encoding="utf-8")
-(base / "SETUP.md").write_text(setup, encoding="utf-8")
+Prefer GitHub's own profile contribution graph and repository information.
 
-zip_path = Path("/mnt/data/kishorsv-emerald-profile-files.zip")
-with ZipFile(zip_path, "w", ZIP_DEFLATED) as z:
-    z.write(base / "README.md", "README.md")
-    z.write(base / "SETUP.md", "SETUP.md")
-    z.write(assets / "profile-banner.svg", "assets/profile-banner.svg")
+Do not fabricate daily activity, commit counts, stars, followers, or programming-language percentages.
 
-print("Created files:")
-print(base / "README.md")
-print(base / "SETUP.md")
-print(assets / "profile-banner.svg")
-print(zip_path)
+## 9. Permanent Reliability Requirements
+
+This is the most important requirement.
+
+Build the README for long-term reliability.
+
+- Keep the main README in standard GitHub-compatible Markdown.
+- Store custom images and SVG assets inside my own GitHub repository.
+- Do not depend on external animation generators or temporary image-hosting services.
+- Avoid JavaScript, external scripts, embedded applications, and unsupported CSS.
+- Do not make the README depend on third-party statistics APIs.
+- Avoid broken image links and unverified URLs.
+- Do not use automatically changing content that can break the entire profile.
+- Make the profile readable even when images are unavailable.
+- Use descriptive image alt text.
+- Keep the design mobile-friendly and accessible.
+- Make external analytics optional, never essential.
+
+## 10. Repository Structure
+
+Organize the profile repository cleanly:
+
+- README.md
+- assets/
+  - profile-banner.svg
+  - project images
+  - technology illustrations
+
+Keep the README easy to update and maintain.
+
+## Final Objective
+
+Create a distinctive, premium, recruiter-friendly GitHub profile that communicates my real identity as an aspiring AI Engineer and Full-Stack Developer.
+
+It should showcase my education, technical skills, actual projects, learning progress, GitHub work, and professional links.
+
+Prioritize accuracy, professional quality, visual consistency, accessibility, and long-term reliability over unnecessary animations and temporary effects.
+
+The README must remain useful even if every optional external service stops working.
