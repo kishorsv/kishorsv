@@ -1,101 +1,85 @@
 
 <div align="center">
 
-# KISHOR S V
-### `AI ENGINEER IN PROGRESS | FULL-STACK DEVELOPER`
+<h3>
+  <code>kishor@github:~$ ./contributions.sh</code>
+</h3>
 
-<p>
-  <img src="assets/terminal-banner.svg" width="100%" alt="Kishor SV terminal banner"/>
-</p>
+<img src="./contrib-heatmap.svg" width="860" alt="Live GitHub contribution heatmap"/>
 
-**Building intelligent solutions. Exploring technology. Creating impact.**
+<br/><br/>
 
-[Portfolio](https://kishorsv.ccbp.tech) •
-[LinkedIn](https://www.linkedin.com/in/kishor-sv/) •
-[GitHub](https://github.com/kishorsv)
+<h3>
+  <code>kishor@github:~$ whoami</code>
+</h3>
 
-</div>
-
----
-
-## `01 / GITHUB ACTIVITY`
-
-<p align="center">
-  <img src="contrib-heatmap.svg" width="100%" alt="GitHub contribution heatmap"/>
-</p>
-
-## `02 / WHO AM I`
-
-<div align="center">
 <table>
-<tr>
-<td width="40%" valign="middle">
-
-<img src="avi-ascii.svg" width="100%" alt="Animated ASCII portrait of Kishor SV"/>
-
-</td>
-<td width="60%" valign="middle">
-
-<img src="info-card.svg" width="100%" alt="Developer information terminal card"/>
-
-</td>
-</tr>
+  <tr>
+    <td valign="top" width="42%">
+      <img
+        src="./avi-ascii.svg"
+        width="370"
+        alt="Animated ASCII portrait of Kishor SV"
+      />
+    </td>
+    <td valign="top" width="58%">
+      <img
+        src="./info-card.svg"
+        width="490"
+        alt="Kishor SV developer information card"
+      />
+    </td>
+  </tr>
 </table>
+
+<br/>
+
+<h3>
+  <code>kishor@github:~$ ls ./projects</code>
+</h3>
+
 </div>
-
-## `03 / ABOUT ME`
-
-- 🎓 B.E. Artificial Intelligence & Machine Learning
-- 🏛️ Mysore Royal Institute of Technology
-- 🎯 Aspiring AI Engineer and Full-Stack Developer
-- 🐍 Python and problem-solving enthusiast
-- 🤖 Exploring AI applications and intelligent systems
-- 🚀 Building real-world software projects
-
-## `04 / TECHNOLOGY STACK`
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,html,css,bootstrap,js,react,ts,nodejs,express,postgres,mongodb,firebase,git,github&perline=7" alt="Technology stack"/>
-</p>
-
-## `05 / FEATURED PROJECTS`
-
-| Project | Description |
-|---|---|
-| [GLOBAL_HEALTH](https://github.com/kishorsv/GLOBAL_HEALTH) | Digital healthcare platform |
-| [MAUSAM](https://github.com/kishorsv/MAUSAM) | AI-driven weather warning system |
-| [Orbital Habitat Designer](https://github.com/kishorsv/Orbital-Habitat-Designer) | Space habitat design project |
-| [Health Companion AI](https://github.com/kishorsv/Health-Companion-ai) | AI-assisted health companion |
-| [Government Office Finder](https://github.com/kishorsv/GOVERNMENT-OFFICE-FINDER-) | Government service discovery |
-
-## `06 / CURRENT LEARNING`
-
-- Python and Data Structures & Algorithms
-- AI and Machine Learning foundations
-- Backend development
-- Database management
-- Full-Stack application development
-
-## `07 / CONNECT`
-
-<p align="center">
-<a href="https://www.linkedin.com/in/kishor-sv/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="https://kishorsv.ccbp.tech">
-<img src="https://img.shields.io/badge/Portfolio-Explore-10B981?style=for-the-badge&logo=googlechrome"/>
-</a>
-<a href="https://github.com/kishorsv">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-</a>
-</p>
 
 ---
 
 <div align="center">
 
-### `while(alive) { learn(); build(); improve(); }`
+**SELECTED PROJECTS**
 
-*Learning every day. Building for tomorrow.*
+</div>
+
+| Repository | Project |
+|---|---|
+| [GLOBAL_HEALTH](https://github.com/kishorsv/GLOBAL_HEALTH) | Digital Healthcare |
+| [MAUSAM](https://github.com/kishorsv/MAUSAM) | AI Weather Warning |
+| [Orbital Habitat Designer](https://github.com/kishorsv/Orbital-Habitat-Designer) | Space Technology |
+| [Health Companion AI](https://github.com/kishorsv/Health-Companion-ai) | AI Healthcare |
+| [Government Office Finder](https://github.com/kishorsv/GOVERNMENT-OFFICE-FINDER-) | Civic Technology |
+
+---
+
+<div align="center">
+
+<h3><code>kishor@github:~$ cat skills.txt</code></h3>
+
+<img src="https://skillicons.dev/icons?i=python,html,css,bootstrap,js,react,ts,nodejs,express,postgres,mongodb,firebase,git,github&perline=7" />
+
+<br/><br/>
+
+<h3><code>kishor@github:~$ connect --with-me</code></h3>
+
+<a href="https://www.linkedin.com/in/kishor-sv/">
+  LinkedIn
+</a> •
+<a href="https://kishorsv.ccbp.tech">
+  Portfolio
+</a> •
+<a href="https://github.com/kishorsv">
+  GitHub
+</a>
+
+<br/><br/>
+
+<code>while(alive) { learn(); build(); improve(); }</code>
 
 </div>
